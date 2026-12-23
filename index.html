@@ -1,0 +1,14 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="color-scheme" content="dark light"><title>Прилив</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="stylesheet" href="app.css"></head><body>
+<main id="view"></main>
+<div id="mini" hidden><img alt=""><div class="t"><b></b><span></span></div><button data-a="toggle" aria-label="Играть или пауза">▶</button></div>
+<nav><button data-tab="home">Волна</button><button data-tab="search">Поиск</button><button data-tab="library">Медиатека</button><button data-tab="cloud">SoundCloud</button></nav>
+<section id="full" aria-label="Плеер"><button class="grab" data-a="close" aria-label="Свернуть"></button>
+<img id="art" alt=""><h2></h2><p></p>
+<input id="seek" type="range" min="0" max="1000" value="0" aria-label="Позиция"><div class="times"><span></span><span></span></div>
+<div class="ctl"><button data-a="shuffle" aria-label="Перемешать">⇄</button><button data-a="prev" aria-label="Назад">⏮︎</button><button data-a="toggle" class="big" aria-label="Играть или пауза">▶</button><button data-a="next" aria-label="Вперёд">⏭︎</button><button data-a="repeat" aria-label="Повтор">↻</button></div>
+<div class="row2"><button data-a="like">♡ В избранное</button><a id="ext" target="_blank" rel="noopener">Открыть в Spotify</a></div></section>
+<div id="toast" role="status"></div><script src="app.js"></script></body></html>
